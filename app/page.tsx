@@ -218,20 +218,15 @@ export default async function Home() {
           </div>
         </div>
       </section>
-      {/* downloads + newsletter */}
+      {/* newsletter */}
       <section style={{ background: "#F3ECE2", paddingTop: "56px", paddingBottom: "56px" }}>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "40px", alignItems: "center", justifyContent: "space-between" }}>
-          <div style={{ flex: "1 1 420px", minWidth: "0" }}>
+          <div style={{ flex: "1 1 380px", minWidth: "0" }}>
             <h2 style={{ margin: "0 0 8px", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "34px" }}>Stay informed</h2>
-            <p style={{ margin: "0 0 16px", fontSize: "16px", color: "#3A4650" }}>Get development updates, service notices and our newsletter.</p>
-            <NewsletterForm />
+            <p style={{ margin: "0", fontSize: "16px", color: "#3A4650" }}>Get development updates, service notices and our newsletter.</p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
-            <a href="#" style={{ display: "inline-flex", alignItems: "center", minHeight: "48px", padding: "0 18px", background: "#FFFFFF", border: "1px solid #D8CDBF", color: "#1B2228", textDecoration: "none", fontWeight: 700 }}>Download brochure</a>
-            {' '}
-            <a href="#" style={{ display: "inline-flex", alignItems: "center", minHeight: "48px", padding: "0 18px", background: "#FFFFFF", border: "1px solid #D8CDBF", color: "#1B2228", textDecoration: "none", fontWeight: 700 }}>Download the ORIIS app</a>
-            {' '}
-            <Link href="/blog" style={{ display: "inline-flex", alignItems: "center", minHeight: "48px", padding: "0 18px", background: "#FFFFFF", border: "1px solid #D8CDBF", color: "#1B2228", textDecoration: "none", fontWeight: 700 }}>Newsletters</Link>
+          <div style={{ flex: "1 1 420px", minWidth: "0" }}>
+            <NewsletterForm />
           </div>
         </div>
       </section>

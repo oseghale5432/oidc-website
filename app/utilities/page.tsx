@@ -59,7 +59,6 @@ export default function UtilitiesPage() {
             <h2 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "48px", lineHeight: 1.05 }}>Reliable power, built for resilience</h2>
             <p style={{ margin: "0", fontSize: "17px", lineHeight: 1.65, color: "#3A4650" }}>The primary source of power on Orange Island is EKEDC, providing approximately 20 hours of electricity supply daily. To complement this, we have integrated with an Independent Power Producer (IPP) — our partnership with <strong>DEL / Viathan</strong> — to enhance our energy resilience and long-term sustainability. Backup generators are also on standby for emergency situations.</p>
             <div style={{ background: "#FFF6EE", border: "1px solid #F1D2B4", padding: "20px", fontSize: "16px", lineHeight: 1.6 }}><strong>Advice for residents:</strong> we strongly advise all residents to install solar connections in their homes as an additional and reliable alternative power source.</div>
-            <p style={{ margin: "0", fontSize: "15px", color: "#5B6670" }}>[Add IPP details to confirm: plant capacity, hours of supply, tariff/metering arrangement, go-live date.]</p>
           </div>
           <div style={{ flex: "1 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
             <div style={{ padding: "20px", border: "1px solid #E5DED3", display: "flex", gap: "16px", alignItems: "center" }}>
