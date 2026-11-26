@@ -71,7 +71,7 @@ export default function ApprovalProcessPage() {
       id: 0,
       title: 'PRE-CONSTRUCTION PERMIT',
       badge: 'Early start · optional',
-      note: 'Available once your land payment is complete — OIDC can issue it while your designs are still being approved. It allows site preparation only (site clearing, sand filling, fencing, soil testing, beacon positioning), not full construction.',
+      note: 'Available once your Development Fee has been made — OIDC can issue it while your designs are still being approved. It allows site preparation only (site clearing, sand filling, fencing, soil testing, beacon positioning), not full construction.',
       oidc: [
         'Send development fees',
         'Send OI development guidance manual',
@@ -109,7 +109,7 @@ export default function ApprovalProcessPage() {
               Construction Document Flow
             </h3>
             <p className="text-gray-600 max-w-3xl leading-relaxed font-light text-lg">
-              Approvals move between Orange Island (OIDC) and Lagos State: OIDC approves your concept design, Lagos State approves your drawings, then OIDC issues your Construction Permit. A Pre-construction Permit can be issued earlier, once your land payment is complete.
+              Approvals move between Orange Island (OIDC) and Lagos State: OIDC approves your concept design, Lagos State approves your drawings, then OIDC issues your Construction Permit. A Pre-construction Permit can be issued earlier, once your Development Fee has been made.
             </p>
           </div>
 

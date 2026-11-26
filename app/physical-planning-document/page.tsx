@@ -201,7 +201,7 @@ export default function PhysicalPlanningPage() {
       content: (
         <div className="space-y-4">
           <p className="text-gray-600 font-light leading-relaxed">
-            Once your land payment is complete, Orange Island can issue a Pre-Construction Permit so you can start preparing your site while your designs are being approved (Steps 3 and 4). It allows:
+            Once your Development Fee has been made, Orange Island can issue a Pre-Construction Permit so you can start preparing your site while your designs are being approved (Steps 3 and 4). It allows:
           </p>
           <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 list-disc list-inside">
             <li>Site clearing</li>

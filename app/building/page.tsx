@@ -35,7 +35,7 @@ export default function BuildingPage() {
           </ol>
           <div style={{ marginTop: "20px", display: "flex", flexWrap: "wrap", gap: "8px 16px", alignItems: "baseline", padding: "16px 20px", background: "#FFF6EE", border: "1px solid #F1D2B4", fontSize: "15px", lineHeight: 1.6 }}>
             <strong style={{ fontSize: "13px", letterSpacing: "2px", color: "#A9481A" }}>EARLY START</strong>
-            <span style={{ flex: "1 1 480px" }}>Once your land payment is complete, OIDC can issue a <strong>Pre-construction Permit</strong> so you can begin site works while your designs are being approved. It does not allow full construction. <a href="#pre-construction">What it covers</a></span>
+            <span style={{ flex: "1 1 480px" }}>Once your Development Fee has been made, OIDC can issue a <strong>Pre-construction Permit</strong>. <a href="#pre-construction">What it covers</a>.</span>
           </div>
         </div>
       </section>
@@ -172,7 +172,7 @@ export default function BuildingPage() {
             </div>
             <p style={{ margin: "20px 0 0", padding: "14px 16px", background: "#EEF3EA", fontSize: "15px" }}>All statutory payments are made directly to Lagos State. Orange Island does not charge for this process.</p>
           </div>
-          <h3 style={{ margin: "40px 0 16px", fontSize: "16px", letterSpacing: "3px", color: "#A9481A" }}>OIDC APPROVALS</h3>
+          <h3 style={{ margin: "40px 0 16px", fontSize: "16px", letterSpacing: "3px", color: "#A9481A" }}>OIDC CONSENT</h3>
           <div className="g2">
             <article style={{ background: "#FFFFFF", border: "1px solid #E5DED3", borderTop: "4px solid #0E2838", padding: "28px", display: "flex", flexDirection: "column", gap: "12px" }}>
               <span style={{ fontSize: "13px", color: "#5B6670", fontWeight: 700 }}>STEP 5</span>
@@ -215,7 +215,7 @@ export default function BuildingPage() {
             <div style={{ flex: "1 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
               <span style={{ fontSize: "13px", letterSpacing: "2px", color: "#A9481A", fontWeight: 700 }}>EARLY START · OPTIONAL</span>
               <h4 style={{ margin: "0", fontSize: "22px" }}>Pre-construction permit</h4>
-              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Available once your land payment to Orange Island is complete — you don’t need to wait for your designs to be approved. It lets you start preparing your site while Steps 3 and 4 are in progress.</p>
+              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Available once your Development Fee has been made — you don’t need to wait for your designs to be approved. It lets you start preparing your site while Steps 3 and 4 are in progress.</p>
               <p style={{ margin: "0", fontSize: "15px", fontWeight: 700, color: "#7E3411" }}>It does not allow full construction. Building work can only start after you receive your Construction Permit (Step 5).</p>
             </div>
             <div style={{ flex: "1 1 280px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
