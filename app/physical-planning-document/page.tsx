@@ -73,7 +73,7 @@ export default function PhysicalPlanningPage() {
     },
     {
       id: 'STEP 3',
-      title: 'Prepare Concept Architectural Design',
+      title: 'Concept Design & OIDC Concept Approval',
       content: (
         <div className="space-y-6">
           <p className="text-gray-600 font-light leading-relaxed">
@@ -93,11 +93,11 @@ export default function PhysicalPlanningPage() {
           </p>
           
           <div className="bg-gray-50 border border-gray-100 p-5 rounded-lg mt-4">
-            <h5 className="font-bold text-gray-900 mb-2 text-sm tracking-wide">Review Outcome</h5>
+            <h5 className="font-bold text-gray-900 mb-2 text-sm tracking-wide">Submit to Orange Island (OIDC) for concept approval</h5>
             <p className="text-gray-600 text-sm mb-2">Once approved by Orange Island:</p>
             <ul className="list-disc list-inside text-sm text-gray-600 space-y-1">
               <li>You will receive a Concept Approval Letter (Stamped &quot;ACCEPTED&quot;)</li>
-              <li>You can then proceed to Lagos State approvals</li>
+              <li>You can then proceed to Step 4, Lagos State approvals</li>
             </ul>
           </div>
         </div>
@@ -148,32 +148,11 @@ export default function PhysicalPlanningPage() {
     },
     {
       id: 'STEP 5',
-      title: 'Pre-Construction Permit',
+      title: 'OIDC Construction Permit',
       content: (
         <div className="space-y-4">
           <p className="text-gray-600 font-light leading-relaxed">
-            Before full construction, you must obtain a Pre-Construction Permit, which allows:
-          </p>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 list-disc list-inside">
-            <li>Site clearing</li>
-            <li>Sand filling</li>
-            <li>Fence construction</li>
-            <li>Soil testing</li>
-            <li>Beacon positioning</li>
-          </ul>
-          <p className="text-sm font-semibold text-emerald-600 flex items-center gap-2 mt-4">
-            <span>✅</span> Site Induction is mandatory before any activity begins.
-          </p>
-        </div>
-      )
-    },
-    {
-      id: 'STEP 6',
-      title: 'Construction Permit',
-      content: (
-        <div className="space-y-4">
-          <p className="text-gray-600 font-light leading-relaxed">
-            To begin full construction, submit the following to Orange Island Management:
+            Once Lagos State has approved your designs, come back to Orange Island for your Construction Permit. Submit the following to Orange Island Management:
           </p>
           <ul className="grid grid-cols-1 sm:grid-cols-2 text-sm text-gray-600 list-disc list-inside gap-y-2">
             <li>Approved LASPPPA & LASBCA drawings</li>
@@ -191,8 +170,8 @@ export default function PhysicalPlanningPage() {
       )
     },
     {
-      id: 'STEP 7',
-      title: 'Construction Phase Guidelines',
+      id: 'STEP 6',
+      title: 'Construction & Post-Construction',
       content: (
         <div className="space-y-4">
           <p className="text-gray-600 font-light leading-relaxed">
@@ -204,6 +183,39 @@ export default function PhysicalPlanningPage() {
             <li>Adhere to estate regulations and working hours</li>
             <li>Keep all contractors registered with Management</li>
           </ul>
+          <p className="text-gray-600 font-light leading-relaxed">
+            After construction:
+          </p>
+          <ul className="space-y-2 text-sm text-gray-600 list-disc list-inside">
+            <li>Submit your Lagos State certificate of fitness for habitation</li>
+            <li>Orange Island inspects estate infrastructure around your plot</li>
+            <li>Connection to power, water and sewage once compliance is confirmed</li>
+            <li>Refund of caution fees (where there is no default)</li>
+          </ul>
+        </div>
+      )
+    },
+    {
+      id: 'EARLY START · OPTIONAL',
+      title: 'Pre-Construction Permit',
+      content: (
+        <div className="space-y-4">
+          <p className="text-gray-600 font-light leading-relaxed">
+            Once your land payment is complete, Orange Island can issue a Pre-Construction Permit so you can start preparing your site while your designs are being approved (Steps 3 and 4). It allows:
+          </p>
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-600 list-disc list-inside">
+            <li>Site clearing</li>
+            <li>Sand filling</li>
+            <li>Fence construction</li>
+            <li>Soil testing</li>
+            <li>Beacon positioning</li>
+          </ul>
+          <p className="text-sm font-semibold text-emerald-600 flex items-center gap-2 mt-4">
+            <span>✅</span> Site Induction is mandatory before any activity begins.
+          </p>
+          <p className="text-sm font-semibold text-[#7E3411]">
+            It does not allow full construction. Building work can only start after you receive your Construction Permit (Step 5).
+          </p>
         </div>
       )
     }

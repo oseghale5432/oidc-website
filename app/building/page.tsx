@@ -24,16 +24,19 @@ export default function BuildingPage() {
       {/* process overview */}
       <section style={{ background: "#FFFFFF", borderBottom: "1px solid #E5DED3", paddingTop: "40px", paddingBottom: "40px" }}>
         <div className="wrap">
-          <h2 style={{ margin: "0 0 20px", fontSize: "16px", letterSpacing: "3px", color: "#A9481A" }}>YOUR JOURNEY IN 7 STEPS</h2>
+          <h2 style={{ margin: "0 0 20px", fontSize: "16px", letterSpacing: "3px", color: "#A9481A" }}>YOUR JOURNEY IN 6 STEPS</h2>
           <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexWrap: "wrap", gap: "8px" }}>
             <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 1</strong>Understand your plot regulations</li>
             <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 2</strong>Site &amp; feasibility studies</li>
-            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 3</strong>Concept architectural design</li>
+            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 3</strong>Concept design &amp; OIDC concept approval</li>
             <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 4</strong>Lagos State approvals</li>
-            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 5</strong>Pre-construction permit</li>
-            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 6</strong>Construction permit</li>
-            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 7</strong>Construction phase</li>
+            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 5</strong>OIDC construction permit</li>
+            <li style={{ flex: "1 1 130px", padding: "14px", borderTop: "4px solid #0E2838", fontSize: "15px" }}><strong style={{ display: "block", fontSize: "13px", color: "#5B6670" }}>STEP 6</strong>Construction &amp; post-construction</li>
           </ol>
+          <div style={{ marginTop: "20px", display: "flex", flexWrap: "wrap", gap: "8px 16px", alignItems: "baseline", padding: "16px 20px", background: "#FFF6EE", border: "1px solid #F1D2B4", fontSize: "15px", lineHeight: 1.6 }}>
+            <strong style={{ fontSize: "13px", letterSpacing: "2px", color: "#A9481A" }}>EARLY START</strong>
+            <span style={{ flex: "1 1 480px" }}>Once your land payment is complete, OIDC can issue a <strong>Pre-construction Permit</strong> so you can begin site works while your designs are being approved. It does not allow full construction. <a href="#pre-construction">What it covers</a></span>
+          </div>
         </div>
       </section>
       {/* step 1 regulations */}
@@ -118,7 +121,7 @@ export default function BuildingPage() {
             </ul>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-            <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#A9481A", fontWeight: 700 }}>STEP 3</span>
+            <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#A9481A", fontWeight: 700 }}>STEP 3 · OIDC CONCEPT APPROVAL</span>
             <h2 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "38px" }}>Concept architectural design</h2>
             <p style={{ margin: "0", fontSize: "16px", color: "#3A4650" }}>Your architect must prepare a concept design package, including:</p>
             <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "16px", lineHeight: 1.8, columns: "2" }}>
@@ -130,7 +133,7 @@ export default function BuildingPage() {
               <li>3D perspective views</li>
               <li>Finish schedule</li>
             </ul>
-            <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>All drawings must be to scale and properly dimensioned. Once approved, you will receive a <strong>Concept Approval Letter (stamped “ACCEPTED”)</strong> and can proceed to Lagos State approvals.</p>
+            <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>All drawings must be to scale and properly dimensioned. Submit the package to Orange Island (OIDC) for concept approval. Once approved, you will receive a <strong>Concept Approval Letter (stamped “ACCEPTED”)</strong> and can proceed to Step 4, Lagos State approvals.</p>
           </div>
         </div>
       </section>
@@ -138,7 +141,7 @@ export default function BuildingPage() {
       <section id="approvals" style={{ paddingTop: "72px", paddingBottom: "72px" }}>
         <div className="wrap">
           <h2 style={{ margin: "0 0 8px", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "44px" }}>Approval process</h2>
-          <p style={{ margin: "0 0 32px", fontSize: "17px", color: "#3A4650" }}>Two sets of approvals apply: Lagos State, then Orange Island (OIDC) at each stage of construction.</p>
+          <p style={{ margin: "0 0 32px", fontSize: "17px", color: "#3A4650" }}>Approvals move between Orange Island (OIDC) and Lagos State: OIDC approves your concept design (Step 3), Lagos State approves your drawings (Step 4), then OIDC issues your Construction Permit (Step 5).</p>
           <div style={{ background: "#FFFFFF", border: "1px solid #E5DED3", padding: "32px", marginBottom: "24px" }}>
             <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#A9481A", fontWeight: 700 }}>STEP 4 · LAGOS STATE APPROVALS</span>
             <p style={{ margin: "12px 0 20px", fontSize: "16px", color: "#3A4650" }}>Process approvals directly with the Lagos State Physical Planning Permit Authority (LASPPPA) and the Lagos State Building Control Agency (LASBCA).</p>
@@ -170,24 +173,11 @@ export default function BuildingPage() {
             <p style={{ margin: "20px 0 0", padding: "14px 16px", background: "#EEF3EA", fontSize: "15px" }}>All statutory payments are made directly to Lagos State. Orange Island does not charge for this process.</p>
           </div>
           <h3 style={{ margin: "40px 0 16px", fontSize: "16px", letterSpacing: "3px", color: "#A9481A" }}>OIDC APPROVALS</h3>
-          <div className="g3">
-            <article style={{ background: "#FFFFFF", border: "1px solid #E5DED3", borderTop: "4px solid #C9611F", padding: "28px", display: "flex", flexDirection: "column", gap: "12px" }}>
+          <div className="g2">
+            <article style={{ background: "#FFFFFF", border: "1px solid #E5DED3", borderTop: "4px solid #0E2838", padding: "28px", display: "flex", flexDirection: "column", gap: "12px" }}>
               <span style={{ fontSize: "13px", color: "#5B6670", fontWeight: 700 }}>STEP 5</span>
-              <h4 style={{ margin: "0", fontSize: "22px" }}>Pre-construction permit</h4>
-              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Required before full construction. Allows:</p>
-              <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "15px", lineHeight: 1.8 }}>
-                <li>Site clearing</li>
-                <li>Sand filling</li>
-                <li>Fence construction</li>
-                <li>Soil testing</li>
-                <li>Beacon positioning</li>
-              </ul>
-              <p style={{ margin: "0", fontSize: "15px", fontWeight: 700, color: "#7E3411" }}>Site induction is mandatory before any activity begins.</p>
-            </article>
-            <article style={{ background: "#FFFFFF", border: "1px solid #E5DED3", borderTop: "4px solid #C9611F", padding: "28px", display: "flex", flexDirection: "column", gap: "12px" }}>
-              <span style={{ fontSize: "13px", color: "#5B6670", fontWeight: 700 }}>STEP 6</span>
               <h4 style={{ margin: "0", fontSize: "22px" }}>Construction permit</h4>
-              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Submit to Orange Island Management:</p>
+              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Issued by OIDC once Lagos State has approved your designs. Submit to Orange Island Management:</p>
               <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "15px", lineHeight: 1.7 }}>
                 <li>Approved LASPPPA &amp; LASBCA drawings</li>
                 <li>Structural drawings (COREN certified)</li>
@@ -200,20 +190,46 @@ export default function BuildingPage() {
                 <li>Project signage</li>
                 <li>Functional site toilet</li>
               </ul>
+              <p style={{ margin: "0", fontSize: "15px", fontWeight: 700, color: "#1B2228" }}>Full construction can only begin once you hold this permit.</p>
             </article>
-            <article style={{ background: "#FFFFFF", border: "1px solid #E5DED3", borderTop: "4px solid #C9611F", padding: "28px", display: "flex", flexDirection: "column", gap: "12px" }}>
-              <span style={{ fontSize: "13px", color: "#5B6670", fontWeight: 700 }}>STEP 7 &amp; AFTER</span>
+            <article style={{ background: "#FFFFFF", border: "1px solid #E5DED3", borderTop: "4px solid #0E2838", padding: "28px", display: "flex", flexDirection: "column", gap: "12px" }}>
+              <span style={{ fontSize: "13px", color: "#5B6670", fontWeight: 700 }}>STEP 6</span>
               <h4 style={{ margin: "0", fontSize: "22px" }}>Construction &amp; post-construction</h4>
               <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>During construction:</p>
-              <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "15px", lineHeight: 1.8 }}>
+              <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "15px", lineHeight: 1.7 }}>
                 <li>Comply with approved drawings</li>
                 <li>Maintain site safety standards</li>
                 <li>Adhere to estate regulations and working hours</li>
                 <li>Keep all contractors registered with Management</li>
               </ul>
-              <p style={{ margin: "0", fontSize: "15px", color: "#5B6670" }}>Post-construction: [completion inspection, utility connections and occupancy sign-off — confirm requirements].</p>
+              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>After construction:</p>
+              <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "15px", lineHeight: 1.7 }}>
+                <li>Submit your Lagos State certificate of fitness for habitation</li>
+                <li>OIDC inspects estate infrastructure around your plot</li>
+                <li>Connection to power, water and sewage once compliance is confirmed</li>
+                <li>Refund of caution fees (where there is no default)</li>
+              </ul>
             </article>
           </div>
+          <article id="pre-construction" style={{ marginTop: "24px", background: "#FFFFFF", border: "2px dashed #C9B8A6", padding: "28px", display: "flex", flexWrap: "wrap", gap: "24px 48px" }}>
+            <div style={{ flex: "1 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "2px", color: "#A9481A", fontWeight: 700 }}>EARLY START · OPTIONAL</span>
+              <h4 style={{ margin: "0", fontSize: "22px" }}>Pre-construction permit</h4>
+              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Available once your land payment to Orange Island is complete — you don’t need to wait for your designs to be approved. It lets you start preparing your site while Steps 3 and 4 are in progress.</p>
+              <p style={{ margin: "0", fontSize: "15px", fontWeight: 700, color: "#7E3411" }}>It does not allow full construction. Building work can only start after you receive your Construction Permit (Step 5).</p>
+            </div>
+            <div style={{ flex: "1 1 280px", minWidth: "0", display: "flex", flexDirection: "column", gap: "12px" }}>
+              <p style={{ margin: "0", fontSize: "15px", color: "#3A4650" }}>Activities allowed:</p>
+              <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "15px", lineHeight: 1.8 }}>
+                <li>Site clearing</li>
+                <li>Sand filling</li>
+                <li>Fence construction</li>
+                <li>Soil testing</li>
+                <li>Beacon positioning</li>
+              </ul>
+              <p style={{ margin: "0", fontSize: "15px", color: "#5B6670" }}>Site induction is mandatory before any activity begins.</p>
+            </div>
+          </article>
         </div>
       </section>
       {/* help band */}

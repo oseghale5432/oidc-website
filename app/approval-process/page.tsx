@@ -4,33 +4,42 @@ import PageTitle from '@/components/site/PageTitle';
 
 export const metadata: Metadata = {
   title: 'Approval Process - Orange Island Lagos',
-  description: 'Requirements and guidelines for construction approval on Orange Island. Understand the pre-construction, construction, and post-construction stages.',
+  description: 'How building approval works on Orange Island: OIDC concept approval, Lagos State approvals, the OIDC construction permit and post-construction, plus the early pre-construction permit.',
 };
 
 export default function ApprovalProcessPage() {
-  const stages = [
+  type Stage = { id: number; title: string; badge?: string; note?: string; oidc: string[]; subscriber: string[] };
+  const stages: Stage[] = [
     {
       id: 1,
-      title: 'PRECONSTRUCTION PERMIT',
+      title: 'CONCEPT DESIGN APPROVAL',
+      note: 'Your architect prepares a concept design package and submits it to OIDC. Approval is required before you go to Lagos State.',
       oidc: [
-        'Send development fees',
-        'Send OI development guidance manual',
-        'Send OI rules and regulations',
-        'Send Orange Island safety health environment and quality (sheq) policy',
-        'Send OI preconstruction permit',
+        'Review the concept design package against the plot regulations',
+        'Issue a Concept Approval Letter (stamped “ACCEPTED”)',
       ],
       subscriber: [
-        'Pay development fees',
-        'Acknowledge OI development guidance manual',
-        'Acknowledge OI rules and regulations',
-        'Acknowledge OI safety health environment and quality (sheq) policy',
-        'Acknowledge OI fence concept design',
-        'Receive preconstruction permit',
+        'Submit a concept design package prepared by your architect: \n• Site plan with analysis \n• Floor plans \n• Roof plan \n• Sections (minimum 2) \n• Elevations (all sides) \n• 3D perspective views \n• Finish schedule',
+        'Ensure all drawings are to scale and properly dimensioned',
       ],
     },
     {
       id: 2,
+      title: 'LAGOS STATE APPROVALS',
+      note: 'With your Concept Approval Letter, process your approvals directly with Lagos State.',
+      oidc: [
+        'No OIDC action or fees at this stage — all statutory payments are made directly to Lagos State',
+      ],
+      subscriber: [
+        'Obtain a planning permit from the Lagos State Physical Planning Permit Authority (LASPPPA)',
+        'Obtain construction approval from the Lagos State Building Control Agency (LASBCA)',
+        'Bring the approved drawings back to OIDC to apply for your Construction Permit',
+      ],
+    },
+    {
+      id: 3,
       title: 'CONSTRUCTION PERMIT',
+      note: 'Issued by OIDC after Lagos State has approved your designs. Full construction can only begin once you hold this permit.',
       oidc: [
         'Review all documents.',
         'Approve and prepare construction permit',
@@ -46,7 +55,7 @@ export default function ApprovalProcessPage() {
       ],
     },
     {
-      id: 3,
+      id: 4,
       title: 'POST CONSTRUCTION',
       oidc: [
         'Inspection of OI infrastructures',
@@ -56,6 +65,27 @@ export default function ApprovalProcessPage() {
       ],
       subscriber: [
         'Submit certificate of fitness for habitation from LASG.',
+      ],
+    },
+    {
+      id: 0,
+      title: 'PRE-CONSTRUCTION PERMIT',
+      badge: 'Early start · optional',
+      note: 'Available once your land payment is complete — OIDC can issue it while your designs are still being approved. It allows site preparation only (site clearing, sand filling, fencing, soil testing, beacon positioning), not full construction.',
+      oidc: [
+        'Send development fees',
+        'Send OI development guidance manual',
+        'Send OI rules and regulations',
+        'Send Orange Island safety health environment and quality (sheq) policy',
+        'Send OI preconstruction permit',
+      ],
+      subscriber: [
+        'Pay development fees',
+        'Acknowledge OI development guidance manual',
+        'Acknowledge OI rules and regulations',
+        'Acknowledge OI safety health environment and quality (sheq) policy',
+        'Acknowledge OI fence concept design',
+        'Receive preconstruction permit',
       ],
     },
   ];
@@ -78,22 +108,28 @@ export default function ApprovalProcessPage() {
             <h3 className="text-3xl font-bold text-gray-900 mb-6">
               Construction Document Flow
             </h3>
-            <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed font-light text-lg">
-              Below are the required stages for obtaining your construction permits and eventual habitation certificates on Orange Island.
+            <p className="text-gray-600 max-w-3xl leading-relaxed font-light text-lg">
+              Approvals move between Orange Island (OIDC) and Lagos State: OIDC approves your concept design, Lagos State approves your drawings, then OIDC issues your Construction Permit. A Pre-construction Permit can be issued earlier, once your land payment is complete.
             </p>
           </div>
 
           <div className="bg-[#f8f8f8] p-6 md:p-10">
-            <div className="grid gap-8 lg:grid-cols-3">
+            <div className="grid gap-8 lg:grid-cols-2">
               {stages.map((stage) => (
-                <div key={stage.id} className="overflow-hidden rounded-[10px] border border-[#dce0e5] bg-white">
+                <div key={stage.id} className={`overflow-hidden rounded-[10px] bg-white ${stage.badge ? 'border-2 border-dashed border-[#C9B8A6] lg:col-span-2' : 'border border-[#dce0e5]'}`}>
                   {/* Stage Header */}
                   <div className="flex items-center gap-4 border-b border-[#dce0e5] bg-white px-8 py-5 text-[#202124]">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#d6f2fb] text-xl font-bold text-[#247fa8]">
-                      {stage.id}
+                    <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-xl font-bold ${stage.badge ? 'bg-[#FFF1E3] text-[#A9481A]' : 'bg-[#0E2838] text-white'}`}>
+                      {stage.badge ? '★' : stage.id}
                     </span>
-                    <h4 className="text-xl font-bold tracking-wide">{stage.title}</h4>
+                    <div>
+                      {stage.badge && <p className="text-xs font-bold uppercase tracking-widest text-[#A9481A]">{stage.badge}</p>}
+                      <h4 className="text-xl font-bold tracking-wide">{stage.title}</h4>
+                    </div>
                   </div>
+                  {stage.note && (
+                    <p className="border-b border-[#dce0e5] bg-[#FBF8F3] px-8 py-4 text-sm leading-relaxed text-[#3A4650]">{stage.note}</p>
+                  )}
 
                   {/* Stage Details Split */}
                   <div className="grid divide-y divide-gray-100">
