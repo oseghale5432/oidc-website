@@ -3,66 +3,134 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import type { ReactNode } from 'react';
 
-const INSTAGRAM = 'https://www.instagram.com/orangeislandng/';
+const PHONE_DISPLAY = '0906 989 3085';
+const PHONE_TEL = '+2349069893085';
+const EMAIL = 'facilities.management@orangeislandng.com';
+const INSTAGRAM_URL = 'https://www.instagram.com/orangeislandng/';
+const INSTAGRAM_HANDLE = '@orangeislandng';
 
-/** Full four-column footer on the home page, compact footer on inner pages (as in the design). */
+/* ---------- icons (inline SVG, inherit currentColor) ---------- */
+const svgProps = {
+  width: 18,
+  height: 18,
+  viewBox: '0 0 24 24',
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 1.8,
+  strokeLinecap: 'round' as const,
+  strokeLinejoin: 'round' as const,
+  'aria-hidden': true,
+};
+
+const PinIcon = () => (
+  <svg {...svgProps}>
+    <path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z" />
+    <circle cx="12" cy="9.5" r="2.5" />
+  </svg>
+);
+
+const PhoneIcon = () => (
+  <svg {...svgProps}>
+    <path d="M5 3.5h3.2l1.6 4.2-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2 4.2 1.6V17a2 2 0 0 1-2 2A15.5 15.5 0 0 1 3 5.5a2 2 0 0 1 2-2z" />
+  </svg>
+);
+
+const MailIcon = () => (
+  <svg {...svgProps}>
+    <rect x="3" y="5" width="18" height="14" rx="2" />
+    <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+  </svg>
+);
+
+const InstagramIcon = () => (
+  <svg {...svgProps}>
+    <rect x="3" y="3" width="18" height="18" rx="5" />
+    <circle cx="12" cy="12" r="4" />
+    <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none" />
+  </svg>
+);
+
+/* ---------- building blocks ---------- */
+function ContactRow({ icon, label, children }: { icon: ReactNode; label: string; children: ReactNode }) {
+  return (
+    <li className="footer-contact-row">
+      <span className="footer-icon">{icon}</span>
+      <span style={{ display: 'flex', flexDirection: 'column', gap: '2px', minWidth: 0 }}>
+        <span className="footer-label">{label}</span>
+        <span style={{ fontSize: '15px', lineHeight: 1.5, color: '#FFFFFF', overflowWrap: 'break-word' }}>{children}</span>
+      </span>
+    </li>
+  );
+}
+
+function ColumnTitle({ children }: { children: ReactNode }) {
+  return <h2 className="footer-title">{children}</h2>;
+}
+
 export default function SiteFooter() {
   const pathname = usePathname() || '/';
   if (pathname.startsWith('/admin')) return null;
 
-  if (pathname !== '/') {
-    return (
-      <footer className="tpl" style={{ background: '#0E2838', color: '#D6DFE5', paddingTop: '40px', paddingBottom: '28px' }}>
-        <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '20px', fontSize: '14px' }}>
-          <Image src="/logo-white.png" alt="Orange Island" width={1047} height={484} style={{ height: '48px', width: 'auto', display: 'block' }} />
-          <span style={{ lineHeight: 1.6 }}>
-            Facilities team: 0906 989 3085 · facilities.management@orangeislandng.com
-            <br />
-            On Oba Ademola Elegushi Boulevard, Lagoon District, Freedom Way, Lekki Phase 1, Lagos.
-          </span>
-          <span style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
-            <span>©2026 Orange Island</span>
-            <a href="#" style={{ color: '#D6DFE5' }}>Terms &amp; Conditions</a>
-            <a href="#" style={{ color: '#D6DFE5' }}>Privacy Policy</a>
-          </span>
-        </div>
-      </footer>
-    );
-  }
-
   return (
-    <footer id="contact" className="tpl" style={{ background: '#0E2838', color: '#D6DFE5', paddingTop: '56px', paddingBottom: '32px' }}>
+    <footer id={pathname === '/' ? 'contact' : undefined} className="tpl site-footer">
       <div className="wrap">
-        <div className="g4" style={{ gap: '32px' }}>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            <Image src="/logo-white.png" alt="Orange Island" width={1047} height={484} style={{ height: '56px', width: 'auto', display: 'block', alignSelf: 'flex-start', marginBottom: '6px' }} />
-            <span style={{ fontSize: '14px', lineHeight: 1.6 }}>Orange Island Development Company<br />On Oba Ademola Elegushi Boulevard,<br />Lagoon District, Freedom Way,<br />Lekki Phase 1, Lagos.</span>
+        <div className="footer-grid">
+          {/* brand */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
+            <Image src="/logo-white.png" alt="Orange Island" width={1047} height={484} style={{ height: '56px', width: 'auto', display: 'block', alignSelf: 'flex-start' }} />
+            <p style={{ margin: 0, fontSize: '15px', lineHeight: 1.65, color: '#C3D2DB', maxWidth: '320px' }}>
+              A master planned waterfront community on the Lagos Lagoon, delivered by Orange Island Development Company.
+            </p>
+            <span className="footer-badge">PROUDLY NIGERIAN</span>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '15px' }}>
-            <span style={{ fontWeight: 700, color: '#FFFFFF' }}>Contact</span>
-            <span style={{ color: '#D6DFE5' }}>Facilities team</span>
-            <a href="tel:+2349069893085" style={{ color: '#F2A65A' }}>0906 989 3085</a>
-            <a href="mailto:facilities.management@orangeislandng.com" style={{ color: '#F2A65A', fontSize: '14px' }}>facilities.management<wbr />@orangeislandng.com</a>
+
+          {/* contact */}
+          <div>
+            <ColumnTitle>Contact us</ColumnTitle>
+            <ul className="footer-list">
+              <ContactRow icon={<PhoneIcon />} label="Facilities helpdesk">
+                <a href={`tel:${PHONE_TEL}`} className="footer-link-strong">{PHONE_DISPLAY}</a>
+              </ContactRow>
+              <ContactRow icon={<MailIcon />} label="Email">
+                <a href={`mailto:${EMAIL}`} className="footer-link-strong">facilities.management<wbr />@orangeislandng.com</a>
+              </ContactRow>
+              <ContactRow icon={<PinIcon />} label="Address">
+                <span style={{ color: '#D6DFE5' }}>Oba Ademola Elegushi Boulevard, Lagoon District, Freedom Way, Lekki Phase 1, Lagos</span>
+              </ContactRow>
+            </ul>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '15px' }}>
-            <span style={{ fontWeight: 700, color: '#FFFFFF' }}>The island</span>
-            <Link href="/about" style={{ color: '#D6DFE5' }}>Who we are</Link>
-            <Link href="/utilities" style={{ color: '#D6DFE5' }}>Utilities &amp; infrastructure</Link>
-            <Link href="/building" style={{ color: '#D6DFE5' }}>Building on the island</Link>
-            <Link href="/blog" style={{ color: '#D6DFE5' }}>News &amp; media</Link>
+
+          {/* links */}
+          <div>
+            <ColumnTitle>The island</ColumnTitle>
+            <ul className="footer-list footer-nav">
+              <li><Link href="/about">Who we are</Link></li>
+              <li><Link href="/utilities">Utilities &amp; infrastructure</Link></li>
+              <li><Link href="/building">Building on the island</Link></li>
+              <li><Link href="/approval-process">Approval process</Link></li>
+              <li><Link href="/blog">News &amp; media</Link></li>
+              <li><Link href="/contact">Contact</Link></li>
+            </ul>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '15px' }}>
-            <span style={{ fontWeight: 700, color: '#FFFFFF' }}>Follow us</span>
-            <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" style={{ color: '#D6DFE5' }}>Instagram @orangeislandng</a>
-            <span style={{ marginTop: '12px', fontSize: '13px', letterSpacing: '2px', color: '#F2A65A', fontWeight: 700 }}>PROUDLY NIGERIAN</span>
+
+          {/* social */}
+          <div>
+            <ColumnTitle>Follow us</ColumnTitle>
+            <ul className="footer-list">
+              <ContactRow icon={<InstagramIcon />} label="Instagram">
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="footer-link-strong">{INSTAGRAM_HANDLE}</a>
+              </ContactRow>
+            </ul>
           </div>
         </div>
-        <div style={{ marginTop: '40px', paddingTop: '20px', borderTop: '1px solid #2E4A5B', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '12px', fontSize: '13px' }}>
-          <span>©2026 Orange Island</span>
-          <span style={{ display: 'flex', gap: '20px' }}>
-            <a href="#" style={{ color: '#D6DFE5' }}>Terms &amp; Conditions</a>
-            <a href="#" style={{ color: '#D6DFE5' }}>Privacy Policy</a>
+
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Orange Island Development Company. All rights reserved.</span>
+          <span style={{ display: 'flex', gap: '24px', flexWrap: 'wrap' }}>
+            <a href="#">Terms &amp; Conditions</a>
+            <a href="#">Privacy Policy</a>
           </span>
         </div>
       </div>

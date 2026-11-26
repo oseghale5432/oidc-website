@@ -44,8 +44,8 @@ export default function AboutPage() {
             <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#A9481A", fontWeight: 700 }}>MASTERPLAN</span>
             <h2 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "44px", lineHeight: 1.05 }}>150 hectares on the Lagos Lagoon</h2>
             <p style={{ margin: "0", fontSize: "17px", lineHeight: 1.65, color: "#3A4650" }}>The project is conceived with the singular aim of creating a super modern up-market residential, mixed use and commercial use mega city on a reclaimed island in the gentle waters of the Lagos Lagoon abutting the Lekki Phase 1 foreshore. It involved dredging sand from the bed of the lagoon, constructing an access land bridge and creating the infrastructure to service the island.</p>
-            <div style={{ height: "320px", background: "#E6ECEF", display: "flex", alignItems: "flex-end", padding: "16px", boxSizing: "border-box", position: "relative", overflow: "hidden" }}>
-              <Image src="/images/orange_map.jpg" alt="Orange Island masterplan" fill sizes="(max-width: 1000px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+            <div style={{ background: "#E6ECEF" }}>
+              <Image src="/images/orange_map.jpg" alt="Orange Island masterplan" width={1098} height={658} sizes="(max-width: 1000px) 100vw, 50vw" style={{ display: "block", width: "100%", height: "auto" }} />
             </div>
           </div>
           <div style={{ flex: "1 1 420px", minWidth: "0" }}>

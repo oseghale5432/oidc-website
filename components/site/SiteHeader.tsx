@@ -46,9 +46,8 @@ export default function SiteHeader() {
   return (
     <div className="tpl">
       {/* utility bar */}
-      <div style={{ background: '#0E2838', color: '#E8EDF0', fontSize: '14px' }}>
-        <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '8px', paddingTop: '10px', paddingBottom: '10px' }}>
-          <span>A Public Private Partnership with the Lagos State Government</span>
+      <div className="utility-bar" style={{ background: '#0E2838', color: '#E8EDF0', fontSize: '14px' }}>
+        <div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'flex-end', alignItems: 'center', gap: '8px', paddingTop: '10px', paddingBottom: '10px' }}>
           <nav aria-label="Audience" className="audience-nav" style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
             <Link href="/utilities" style={{ color: '#FFFFFF', textDecoration: 'none' }}>Residents</Link>
             <Link href="/building" style={{ color: '#FFFFFF', textDecoration: 'none' }}>Plot owners &amp; builders</Link>
