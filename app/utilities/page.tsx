@@ -43,7 +43,7 @@ export default function UtilitiesPage() {
             <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>Approx. 20 hours of daily EKEDC supply</li>
             <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>IPP partnership with DEL / Viathan</li>
             <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>Backup generators for emergencies</li>
-            <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>MTN network connection</li>
+            <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>Inter Contra network infrastructure</li>
             <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>24/7 potable water from a central plant</li>
             <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>Centralised vacuum sewage system</li>
             <li style={{ display: "flex", gap: "10px" }}><span aria-hidden="true" style={{ color: "#4A6A3C", fontWeight: 700 }}>✓</span>Weekly household waste collection</li>
@@ -96,17 +96,18 @@ export default function UtilitiesPage() {
       <section id="connectivity" style={{ paddingTop: "72px", paddingBottom: "72px" }}>
         <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "center" }}>
           <div style={{ flex: "1 1 440px", minWidth: "0", height: "360px", background: "#E6ECEF", display: "flex", alignItems: "flex-end", padding: "16px", boxSizing: "border-box", position: "relative", overflow: "hidden" }}>
-            <Image src="/images/MTN.jpg" alt="MTN network equipment" fill sizes="(max-width: 1000px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+            <Image src="/images/intercontra_telecom.jpg" alt="Inter Contra telecommunications infrastructure" fill sizes="(max-width: 1000px) 100vw, 50vw" style={{ objectFit: "cover" }} />
           </div>
           <div style={{ flex: "1 1 520px", minWidth: "0", display: "flex", flexDirection: "column", gap: "18px" }}>
             <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#A9481A", fontWeight: 700 }}>CONNECTIVITY</span>
-            <h2 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "48px", lineHeight: 1.05 }}>Connected to MTN</h2>
-            <p style={{ margin: "0", fontSize: "17px", lineHeight: 1.65, color: "#3A4650" }}>Orange Island is connected to MTN’s network, giving residents, businesses and building sites access to [fibre / high-speed internet — confirm service]. Smart homes, remote working and security systems are all supported from day one.</p>
+            <h2 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "48px", lineHeight: 1.05 }}>Connected by Inter Contra</h2>
+            <p style={{ margin: "0", fontSize: "17px", lineHeight: 1.65, color: "#3A4650" }}>Our connectivity partner Inter Contra, a telecommunications infrastructure and solutions provider, is bringing reliable network infrastructure to the island — better coverage, faster internet and more dependable communication for residents, businesses and building sites. Smart homes, remote working and security systems are all supported from day one.</p>
             <ul style={{ margin: "0", paddingLeft: "20px", fontSize: "16px", lineHeight: 1.8, color: "#3A4650" }}>
-              <li>[How residents request a connection]</li>
-              <li>[Available packages / speeds]</li>
-              <li>[Support contact for connectivity issues]</li>
+              <li>Telecommunications towers across the island</li>
+              <li>Wireless connectivity for homes and businesses</li>
+              <li>Telecommunications engineering and infrastructure support</li>
             </ul>
+            <Link href="/intercontra" style={{ fontWeight: 700, fontSize: "16px" }}>More about Inter Contra →</Link>
           </div>
         </div>
       </section>

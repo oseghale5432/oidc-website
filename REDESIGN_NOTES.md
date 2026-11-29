@@ -20,13 +20,12 @@ The site now mirrors the "Orange Island Website Redesign" design (boards: Home, 
 - Proudly Nigerian badge sits at the top right of the header; the mobile menu now appears below 1100px.
 - The facilities team is the only contact on the site: 0906 989 3085 · facilities.management@orangeislandng.com (footers, Contact page, Utilities, Building, mobile menu). The general hello@ email and +234 813 299 2279 were removed everywhere, including the archived news posts in `data/db.json`.
 - Lagos State Government and FW Dredging logos on the Who we are page (`public/images/lagos-state-government-logo.png`, `fw-dredging-logo.png`).
+- Connectivity partner is Inter Contra (not MTN): Home and Utilities connectivity sections, Who we are partners and milestones, the facilities form and search all updated; photo is `public/images/intercontra_telecom.jpg`.
 - Venco: Utility Prepayments, Issue Tracking and Community Broadcasts marked “Coming soon”.
 
 ## Still to fill in (placeholders from the design)
 
 - Utilities → Electricity: `[Add IPP details to confirm: plant capacity, hours of supply, tariff/metering arrangement, go-live date.]`
-- Utilities → Connectivity: `[fibre / high-speed internet — confirm service]` and the three bullet placeholders (how to request, packages, support contact). Same wording on the Home "Connected to MTN" card.
 - Who we are → Key milestones: Phase 1 and Phase 2 show `20..` until the exact years are confirmed.
 - Links still pointing to `#`: Home "Take a tour (video)", "Download brochure", "Download the ORIIS app", footer Terms & Conditions / Privacy Policy.
-- Connectivity photos (Home and Utilities) use `public/images/MTN.jpg` (695×441). A larger version (1200px+ wide) would look sharper on high-resolution screens.
 - Board of directors cards have empty photo boxes, as in the design.

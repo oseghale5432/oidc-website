@@ -11,7 +11,7 @@ const TYPES = [
   'Water connection',
   'Construction debris collection',
   'Power / electricity',
-  'MTN connectivity',
+  'Internet / connectivity (Inter Contra)',
   'Report an issue',
   'Other',
 ];

@@ -11,7 +11,7 @@ export default function TeamPage() {
   const directors = [
     { name: 'Lookman Durosinmi-Etti', role: 'Chairman' },
     { name: 'Olayinka Ogunsulire', role: 'Non Executive Director' },
-    { name: 'George Nwanchukwu', role: 'Non Executive Director' },
+    { name: 'George Nwachukwu', role: 'Non Executive Director' },
     { name: 'Chiedu Nweke', role: 'Non Executive Director' },
     { name: 'Theodore Omalu', role: 'Non Executive Director' },
     { name: 'Olusegun Kassim', role: 'Non Executive Director' },

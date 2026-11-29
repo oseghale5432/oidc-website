@@ -95,7 +95,7 @@ export default async function Home() {
             </Link>
             {' '}
             <Link className="tile" href="/utilities" style={{ display: "flex", flexDirection: "column", gap: "8px", padding: "24px", background: "#FFFFFF", border: "1px solid #E5DED3", textDecoration: "none", color: "#1B2228", minHeight: "140px", boxSizing: "border-box" }}>
-              <span style={{ fontWeight: 700, fontSize: "18px", color: "#A9481A" }}>Internet &amp; MTN connectivity →</span>
+              <span style={{ fontWeight: 700, fontSize: "18px", color: "#A9481A" }}>Internet &amp; Inter Contra connectivity →</span>
               <span style={{ fontSize: "15px", color: "#5B6670" }}>Getting your home or site online</span>
             </Link>
             {' '}
@@ -128,12 +128,12 @@ export default async function Home() {
           </article>
           <article style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <div style={{ height: "300px", background: "#E6ECEF", display: "flex", alignItems: "flex-end", padding: "16px", boxSizing: "border-box", position: "relative", overflow: "hidden" }}>
-              <Image src="/images/MTN.jpg" alt="MTN network equipment" fill sizes="(max-width: 1000px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+              <Image src="/images/intercontra_telecom.jpg" alt="Inter Contra telecommunications infrastructure" fill sizes="(max-width: 1000px) 100vw, 50vw" style={{ objectFit: "cover" }} />
             </div>
             <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#A9481A", fontWeight: 700 }}>CONNECTIVITY</span>
-            <h3 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "36px", lineHeight: 1.1 }}>Connected to MTN</h3>
-            <p style={{ margin: "0", fontSize: "17px", lineHeight: 1.6, color: "#3A4650" }}>Orange Island is now connected to MTN’s network, bringing [fibre / high-speed connectivity — confirm service] to homes and building sites across the island. Work, stream and stay in touch from Lagos’ newest waterfront address.</p>
-            <Link href="/utilities" style={{ fontWeight: 700, fontSize: "16px" }}>Get connected →</Link>
+            <h3 style={{ margin: "0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "36px", lineHeight: 1.1 }}>Connected by Inter Contra</h3>
+            <p style={{ margin: "0", fontSize: "17px", lineHeight: 1.6, color: "#3A4650" }}>Through our partnership with Inter Contra, Orange Island is getting reliable network infrastructure — telecommunications towers and wireless connectivity — for homes and building sites across the island. Work, stream and stay in touch from Lagos’ newest waterfront address.</p>
+            <Link href="/intercontra" style={{ fontWeight: 700, fontSize: "16px" }}>About our connectivity partner →</Link>
           </article>
         </div>
       </section>

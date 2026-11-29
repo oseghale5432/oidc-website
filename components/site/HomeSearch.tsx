@@ -9,7 +9,7 @@ const ROUTES: Array<[RegExp, string]> = [
   [/water|borehole/i, '/utilities#water'],
   [/waste|bin|debris|rubbish|refuse|trash/i, '/utilities#waste'],
   [/power|electric|light|ekedc|ipp|del|viathan|solar|generator/i, '/utilities#power'],
-  [/internet|mtn|fibre|fiber|wifi|network|connect/i, '/utilities#connectivity'],
+  [/internet|mtn|intercontra|inter contra|fibre|fiber|wifi|network|connect/i, '/utilities#connectivity'],
   [/venco|app|visitor|gate|access/i, '/utilities#venco'],
   [/permit|construct|build|contractor/i, '/building#approvals'],
   [/approv|design|concept|architect|regulat|setback|height/i, '/building'],

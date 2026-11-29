@@ -32,7 +32,7 @@ export default function AboutPage() {
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>Jan 2014</strong>Joint venture agreement signed with OIDC and Lagos State</li>
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>20..</strong>Phase 1 infrastructure completed</li>
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>20..</strong>Phase 2 infrastructure completed</li>
-              <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#A9481A" }}>2026</strong>Facilities &amp; development stage: IPP with DEL / Viathan and MTN connection</li>
+              <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#A9481A" }}>2026</strong>Facilities &amp; development stage: IPP with DEL / Viathan and Inter Contra connectivity</li>
             </ol>
           </aside>
         </div>
@@ -109,46 +109,75 @@ export default function AboutPage() {
           <h2 style={{ margin: "0 0 32px", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "44px" }}>Board of directors</h2>
           <div className="g4">
             <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
-              <h3 style={{ margin: "0", fontSize: "19px" }}>Olusegun Kassim</h3>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/lookman-durosinmi-etti.jpg" alt="Lookman Durosinmi-Etti" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Lookman Durosinmi-Etti</h3>
               <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Chairman</span>
+              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Co-founder of Etti &amp; Edu; former legal adviser to the Senate Committee on Banking and Currency.</p>
+            </article>
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/olayinka-ogunsulire.jpg" alt="Olayinka Ogunsulire" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Olayinka Ogunsulire</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
+              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Property development and investment professional with over 25 years’ experience; formerly CEO of Heirs Real Estate and MD of ARM Properties. FRICS.</p>
+            </article>
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/george-nwachukwu.jpg" alt="George Nwachukwu" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>George Nwachukwu</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
+              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Managing Director/CEO of FW Dredging; Fellow of the Institute of Chartered Accountants of Nigeria.</p>
+            </article>
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/chiedu-nweke.jpg" alt="Chiedu Nweke" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Chiedu Nweke</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
+              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Managing Director of Swampsea Construction Nigeria; barrister with over 25 years’ post-qualification experience.</p>
+            </article>
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/theodore-omalu.jpg" alt="Theodore Omalu" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Theodore Omalu</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
+              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Executive Director, business development at FW Dredging; over fifteen years’ top management experience.</p>
+            </article>
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/olusegun-kassim.jpg" alt="Olusegun Kassim" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Olusegun Kassim</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
               <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Retired Deputy Inspector General of Police; director of several companies including FW Dredging Limited.</p>
             </article>
             <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
-              <h3 style={{ margin: "0", fontSize: "19px" }}>Olayinka Ogunsulire</h3>
-              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Managing Director</span>
-              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Property development and investment professional with over 25 years’ experience; formerly CEO of Heirs Real Estate and MD of ARM Properties. FRICS.</p>
-            </article>
-            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
-              <h3 style={{ margin: "0", fontSize: "19px" }}>George Nwachukwu</h3>
-              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non Executive Director</span>
-              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Managing Director/CEO of FW Dredging; Fellow of the Institute of Chartered Accountants of Nigeria.</p>
-            </article>
-            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
-              <h3 style={{ margin: "0", fontSize: "19px" }}>Chiedu Nweke</h3>
-              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non Executive Director</span>
-              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Managing Director of Swampsea Construction Nigeria; barrister with over 25 years’ post-qualification experience.</p>
-            </article>
-            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
-              <h3 style={{ margin: "0", fontSize: "19px" }}>Theodore Omalu</h3>
-              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non Executive Director</span>
-              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Executive Director, business development at FW Dredging; over fifteen years’ top management experience.</p>
-            </article>
-            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
-              <h3 style={{ margin: "0", fontSize: "19px" }}>Lookman Durosinmi-Etti</h3>
-              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non Executive Director</span>
-              <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Co-founder of Etti &amp; Edu; former legal adviser to the Senate Committee on Banking and Currency.</p>
-            </article>
-            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
               <h3 style={{ margin: "0", fontSize: "19px" }}>Adekunle Mujeeb Smith</h3>
-              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non Executive Director</span>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
               <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Experience across financial services, consulting and FMCG in Nigeria and the UK, including JP Morgan, London.</p>
+            </article>
+          </div>
+          <h2 style={{ margin: "64px 0 32px", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "36px" }}>Non-Directors</h2>
+          <div className="g4">
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/vaughan-edwards.png" alt="Vaughan Edwards" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "center" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Vaughan Edwards</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>General Manager</span>
+            </article>
+            <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/juyin-agbe-davies.png" alt="Juyin Agbe-Davies" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
+              <h3 style={{ margin: "0", fontSize: "19px" }}>Juyin Agbe-Davies</h3>
+              <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Chief Operating Officer</span>
             </article>
           </div>
         </div>
@@ -160,7 +189,7 @@ export default function AboutPage() {
           <p style={{ margin: "0 0 32px", fontSize: "17px", color: "#3A4650", maxWidth: "820px" }}>The team proudly recognises, supports and celebrates local Nigerian businesses and their international counterparts, creating partnerships that deliver a destination of global standards for all Nigerians to enjoy and be proud of.</p>
           <div className="g3" style={{ gap: "0 32px" }}>
             <div style={{ padding: "14px 0", borderBottom: "1px solid #E5DED3" }}><strong>DEL / Viathan</strong> · Nigeria<br /><span style={{ fontSize: "14px", color: "#5B6670" }}>Independent Power Producer (IPP)</span></div>
-            <div style={{ padding: "14px 0", borderBottom: "1px solid #E5DED3" }}><strong>MTN Nigeria</strong> · Nigeria<br /><span style={{ fontSize: "14px", color: "#5B6670" }}>Connectivity partner</span></div>
+            <div style={{ padding: "14px 0", borderBottom: "1px solid #E5DED3" }}><strong>Inter Contra</strong><br /><span style={{ fontSize: "14px", color: "#5B6670" }}>Connectivity partner</span></div>
             <div style={{ padding: "14px 0", borderBottom: "1px solid #E5DED3" }}><strong>Van Oord Ltd</strong> · The Netherlands<br /><span style={{ fontSize: "14px", color: "#5B6670" }}>Dredging and reclamation contractor</span></div>
             <div style={{ padding: "14px 0", borderBottom: "1px solid #E5DED3" }}><strong>Swampsea Ltd</strong> · Nigeria<br /><span style={{ fontSize: "14px", color: "#5B6670" }}>Construction and development managers</span></div>
             <div style={{ padding: "14px 0", borderBottom: "1px solid #E5DED3" }}><strong>GP Greed and Associates</strong> · South Africa<br /><span style={{ fontSize: "14px", color: "#5B6670" }}>Architects and master planners</span></div>
