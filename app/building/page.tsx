@@ -39,6 +39,29 @@ export default function BuildingPage() {
           </div>
         </div>
       </section>
+      {/* explainer video */}
+      <section style={{ background: "#0E2838", color: "#FFFFFF", paddingTop: "72px", paddingBottom: "80px" }}>
+        <div className="wrap">
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "16px", marginBottom: "28px" }}>
+            <div>
+              <span style={{ fontSize: "13px", letterSpacing: "3px", color: "#F2A65A", fontWeight: 700 }}>WATCH · 1 MINUTE</span>
+              <h2 style={{ margin: "10px 0 0", fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "44px", lineHeight: 1.05 }}>The building &amp; approval process, explained</h2>
+            </div>
+            <p style={{ margin: "0", fontSize: "16px", color: "#C3D2DB", maxWidth: "420px" }}>From plot regulations to your construction permit, in six steps. Captions available.</p>
+          </div>
+          <video
+            controls
+            playsInline
+            preload="metadata"
+            poster="/videos/building-approval-poster.jpg"
+            style={{ display: "block", width: "100%", aspectRatio: "16 / 9", background: "#0A1F2B", boxShadow: "0 24px 60px rgba(0,0,0,0.35)" }}
+          >
+            <source src="/videos/building-approval-explainer.mp4" type="video/mp4" />
+            <track kind="captions" src="/videos/building-approval-explainer.vtt" srcLang="en" label="English" />
+            Your browser can’t play this video. <a href="/videos/building-approval-explainer.mp4" style={{ color: "#F2A65A" }}>Download it here</a>.
+          </video>
+        </div>
+      </section>
       {/* step 1 regulations */}
       <section style={{ paddingTop: "72px", paddingBottom: "72px" }}>
         <div className="wrap">
