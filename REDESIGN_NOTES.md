@@ -26,6 +26,6 @@ The site now mirrors the "Orange Island Website Redesign" design (boards: Home, 
 ## Still to fill in (placeholders from the design)
 
 - Utilities → Electricity: `[Add IPP details to confirm: plant capacity, hours of supply, tariff/metering arrangement, go-live date.]`
-- Who we are → Key milestones: Phase 1 and Phase 2 show `20..` until the exact years are confirmed.
+- Who we are → Key milestones: the Phase 1 and Phase 2 rows are hidden (commented out in `app/about/page.tsx`) until the completion years are confirmed.
 - Links still pointing to `#`: Home "Take a tour (video)", "Download brochure", "Download the ORIIS app", footer Terms & Conditions / Privacy Policy.
 - Board of directors cards have empty photo boxes, as in the design.

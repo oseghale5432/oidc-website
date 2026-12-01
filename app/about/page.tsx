@@ -30,8 +30,10 @@ export default function AboutPage() {
             <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexDirection: "column", gap: "14px", fontSize: "15px" }}>
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>Jan 2013</strong>MoU signed between Lagos State Government and FW Dredging</li>
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>Jan 2014</strong>Joint venture agreement signed with OIDC and Lagos State</li>
+              {/* Hidden until completion dates are confirmed — replace 20.. with the year and uncomment:
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>20..</strong>Phase 1 infrastructure completed</li>
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#0E2838" }}>20..</strong>Phase 2 infrastructure completed</li>
+              */}
               <li style={{ display: "flex", gap: "14px" }}><strong style={{ width: "72px", flex: "none", color: "#A9481A" }}>2026</strong>Facilities &amp; development stage: IPP with DEL / Viathan and Inter Contra connectivity</li>
             </ol>
           </aside>
@@ -157,7 +159,9 @@ export default function AboutPage() {
               <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Retired Deputy Inspector General of Police; director of several companies including FW Dredging Limited.</p>
             </article>
             <article style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <div style={{ aspectRatio: "4/5", background: "#E6ECEF" }}></div>
+              <div style={{ aspectRatio: "4/5", background: "#E6ECEF", position: "relative", overflow: "hidden" }}>
+                <Image src="/images/adekunle-mujeeb-smith.webp" alt="Adekunle Mujeeb Smith" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" style={{ objectFit: "cover", objectPosition: "top" }} />
+              </div>
               <h3 style={{ margin: "0", fontSize: "19px" }}>Adekunle Mujeeb Smith</h3>
               <span style={{ fontSize: "14px", color: "#A9481A", fontWeight: 700 }}>Non-Executive Director</span>
               <p style={{ margin: "0", fontSize: "14px", lineHeight: 1.55, color: "#5B6670" }}>Experience across financial services, consulting and FMCG in Nigeria and the UK, including JP Morgan, London.</p>
